@@ -1,0 +1,33 @@
+# Secrets and Spotify OAuth tokens
+.env
+.env.*
+.cache
+.cache-*
+
+# Python environment, bytecode & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Raw Spotify data exports, processed data & local databases
+data/
+my_spotify_data/
+Spotify Extended Streaming History/
+*.db
+*.sqlite
+*.sqlite3
+*.parquet
+*.csv
+
+# Jupyter Notebooks (if used for EDA/prototyping)
+.ipynb_checkpoints/
+
+# Editor & OS metadata
+.DS_Store
+Thumbs.db
+.vscode/
